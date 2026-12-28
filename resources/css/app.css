@@ -4,6 +4,116 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Playfair Display', ui-serif, Georgia, Cambria, 'Times New Roman', serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+    --color-surface: #fcf9f4;
+    --color-surface-dim: #dcdad5;
+    --color-surface-bright: #fcf9f4;
+    --color-surface-container-lowest: #ffffff;
+    --color-surface-container-low: #f6f3ee;
+    --color-surface-container: #f0ede9;
+    --color-surface-container-high: #ebe8e3;
+    --color-surface-container-highest: #e5e2dd;
+    --color-surface-variant: #e5e2dd;
+    --color-on-surface: #1c1c19;
+    --color-on-surface-variant: #56423d;
+    --color-inverse-surface: #31302d;
+    --color-inverse-on-surface: #f3f0eb;
+    --color-outline: #8a726c;
+    --color-outline-variant: #ddc0b9;
+    --color-primary: #a03e25;
+    --color-primary-container: #c0563b;
+    --color-on-primary: #ffffff;
+    --color-on-primary-container: #ffffff;
+    --color-primary-fixed: #ffdad2;
+    --color-primary-fixed-dim: #ffb4a2;
+    --color-on-primary-fixed: #3c0700;
+    --color-on-primary-fixed-variant: #812811;
+    --color-secondary: #615e5a;
+    --color-secondary-container: #e4dfd9;
+    --color-on-secondary: #ffffff;
+    --color-on-secondary-container: #65625e;
+    --color-tertiary: #00696a;
+    --color-tertiary-container: #008485;
+    --color-on-tertiary: #ffffff;
+    --color-error: #ba1a1a;
+    --color-error-container: #ffdad6;
+    --color-on-error: #ffffff;
+    --color-on-error-container: #93000a;
+    --color-background: #fcf9f4;
+    --color-on-background: #1c1c19;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        background-color: var(--color-surface);
+        color: var(--color-on-surface);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer components {
+    .container-site {
+        @apply mx-auto w-full max-w-[1366px] px-5 sm:px-8 lg:px-12;
+    }
+
+    .type-display {
+        @apply font-serif font-medium text-[34px] leading-[42px] tracking-[-0.015em] md:text-[56px] md:leading-[64px] md:tracking-[-0.02em];
+    }
+
+    .type-headline-lg {
+        @apply font-serif font-medium text-[28px] leading-[36px] tracking-[-0.01em] md:text-[40px] md:leading-[48px] md:tracking-[-0.015em];
+    }
+
+    .type-headline-md {
+        @apply font-serif font-normal text-[26px] leading-[34px] tracking-[-0.01em] sm:text-[32px] sm:leading-[40px];
+    }
+
+    .type-headline-sm {
+        @apply font-serif font-medium text-[21px] leading-[28px] sm:text-[24px] sm:leading-[32px];
+    }
+
+    .type-label-sm {
+        @apply font-sans text-xs font-semibold uppercase leading-4 tracking-[0.06em];
+    }
+
+    .type-label-lg {
+        @apply font-sans text-sm font-medium leading-5 tracking-[0.02em];
+    }
+
+    .btn-primary {
+        @apply inline-flex max-w-full items-center justify-center gap-2 rounded bg-primary px-6 py-3 text-center text-sm font-medium leading-5 tracking-[0.02em] text-on-primary transition-colors duration-200 hover:bg-[#842f1a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary;
+    }
+
+    .btn-secondary {
+        @apply inline-flex max-w-full items-center justify-center gap-2 rounded border border-on-surface bg-transparent px-6 py-3 text-center text-sm font-medium leading-5 tracking-[0.02em] text-on-surface transition-colors duration-200 hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary;
+    }
+
+    .link-editorial {
+        @apply inline-flex items-center gap-1.5 text-sm font-semibold text-primary underline decoration-primary/40 decoration-1 underline-offset-4 transition-colors hover:text-primary-container hover:decoration-primary;
+    }
+
+    .card-surface {
+        @apply rounded-lg border border-outline-variant/50 bg-surface-container-lowest;
+    }
+
+    .chip {
+        @apply inline-flex max-w-full items-center rounded border border-outline-variant/60 bg-surface-container-low px-2.5 py-1 text-xs font-semibold uppercase leading-4 tracking-[0.06em] text-on-surface-variant;
+    }
+
+    .input-field {
+        @apply w-full rounded border border-outline-variant bg-surface-container-lowest px-4 py-3 text-base leading-6 text-on-surface placeholder:text-outline focus:border-primary focus:outline-none;
+    }
 }

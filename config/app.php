@@ -65,7 +65,9 @@ return [
     |
     */
 
-    'timezone' => 'UTC',
+    'timezone' => 'Asia/Jakarta',
+
+    'seed_password' => env('SEED_PASSWORD', 'password'),
 
     /*
     |--------------------------------------------------------------------------
