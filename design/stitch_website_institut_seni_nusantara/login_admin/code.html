@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login Admin — Institut Seni dan Budaya Nusantara</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#ebe8e3",
+            "primary-container": "#c0563b",
+            "surface": "#fcf9f4",
+            "inverse-primary": "#ffb4a2",
+            "on-surface-variant": "#56423d",
+            "on-primary-container": "#ffffff",
+            "primary": "#a03e25",
+            "on-tertiary-fixed": "#002020",
+            "surface-container-highest": "#e5e2dd",
+            "on-secondary": "#ffffff",
+            "primary-fixed": "#ffdad2",
+            "outline": "#8a726c",
+            "on-background": "#1c1c19",
+            "tertiary-container": "#008485",
+            "surface-container": "#f0ede9",
+            "tertiary-fixed-dim": "#74d6d7",
+            "inverse-on-surface": "#f3f0eb",
+            "secondary": "#615e5a",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#e4dfd9",
+            "on-secondary-container": "#65625e",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#f6f3ee",
+            "on-tertiary-container": "#ffffff",
+            "secondary-fixed": "#e7e1dc",
+            "error": "#ba1a1a",
+            "surface-variant": "#e5e2dd",
+            "tertiary": "#00696a",
+            "on-secondary-fixed-variant": "#494643",
+            "surface-dim": "#dcdad5",
+            "on-primary": "#ffffff",
+            "outline-variant": "#ddc0b9",
+            "primary-fixed-dim": "#ffb4a2",
+            "on-secondary-fixed": "#1d1b18",
+            "inverse-surface": "#31302d",
+            "background": "#fcf9f4",
+            "on-primary-fixed": "#3c0700",
+            "on-primary-fixed-variant": "#812811",
+            "error-container": "#ffdad6",
+            "surface-tint": "#a13f26",
+            "tertiary-fixed": "#91f3f3",
+            "secondary-fixed-dim": "#cbc6c1",
+            "on-surface": "#1c1c19",
+            "on-tertiary-fixed-variant": "#004f50",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#fcf9f4",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "space-lg": "2rem",
+            "margin": "3rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col justify-between selection:bg-primary-fixed selection:text-on-primary-fixed">
+<main class="flex-1 flex items-center justify-center w-full max-w-[1366px] mx-auto px-6 md:px-12 py-12">
+<div class="w-full max-w-[460px]">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 md:p-10 shadow-[0_12px_32px_rgba(31,29,26,0.06)]">
+<div class="text-center pb-8 border-b border-outline-variant">
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-surface-container-low border border-outline-variant mb-5">
+<span class="material-symbols-outlined text-primary text-[24px]" data-icon="museum">museum</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">
+            Institut Seni dan Budaya Nusantara
+          </h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-2">
+            Portal Administrasi Kuratorial
+          </p>
+</div>
+<form class="mt-8 space-y-6" id="adminLoginForm" novalidate="">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="identity">
+              Email / Nama Pengguna
+            </label>
+<div class="relative">
+<input autocomplete="username" class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-0 transition-colors duration-200" id="identity" name="identity" placeholder="kurator@isbn.ac.id" required="" type="text"/>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between mb-2">
+<label class="block font-label-lg text-label-lg text-on-surface" for="password">
+                Kata Sandi
+              </label>
+</div>
+<div class="relative">
+<input autocomplete="current-password" class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg pl-4 pr-11 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-0 transition-colors duration-200" id="password" name="password" placeholder="Masukkan kata sandi" required="" type="password"/>
+<button aria-label="Tampilkan atau sembunyikan kata sandi" class="absolute inset-y-0 right-0 flex items-center px-3.5 text-on-surface-variant hover:text-primary transition-colors duration-200" id="togglePassword" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility" id="toggleIcon">visibility</span>
+</button>
+</div>
+</div>
+<div class="hidden rounded-lg bg-error-container px-4 py-3 font-body-md text-body-md text-on-error-container" id="formFeedback">
+            Mohon lengkapi Email / Nama Pengguna dan Kata Sandi Anda.
+          </div>
+<div class="pt-2">
+<button class="w-full bg-primary-container hover:bg-primary text-on-primary-container font-label-lg text-label-lg py-3 px-6 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2" type="submit">
+<span>Masuk ke Dashboard</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</form>
+<div class="mt-8 pt-6 border-t border-outline-variant text-center">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface-variant hover:text-primary border-b border-transparent hover:border-primary pb-0.5 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+<span>Kembali ke Beranda</span>
+</a>
+</div>
+</div>
+<p class="text-center font-label-sm text-label-sm text-outline mt-6">
+        Akses terbatas untuk kurator dan administrator resmi.
+      </p>
+</div>
+</main>
+<script>
+    const togglePasswordBtn = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+    const toggleIcon = document.getElementById('toggleIcon');
+    const loginForm = document.getElementById('adminLoginForm');
+    const identityInput = document.getElementById('identity');
+    const formFeedback = document.getElementById('formFeedback');
+
+    togglePasswordBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.getAttribute('type') === 'password';
+      passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+      toggleIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const identity = identityInput.value.trim();
+      const password = passwordInput.value.trim();
+
+      if (!identity || !password) {
+        formFeedback.classList.remove('hidden');
+        return;
+      }
+
+      formFeedback.classList.add('hidden');
+    });
+  </script>
+</body></html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html><html class="light scroll-smooth" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Profil, Program Studi &amp; Fasilitas — Institut Seni dan Budaya Nusantara</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#ebe8e3",
+            "primary-container": "#c0563b",
+            "surface": "#fcf9f4",
+            "inverse-primary": "#ffb4a2",
+            "on-surface-variant": "#56423d",
+            "on-primary-container": "#ffffff",
+            "primary": "#a03e25",
+            "on-tertiary-fixed": "#002020",
+            "surface-container-highest": "#e5e2dd",
+            "on-secondary": "#ffffff",
+            "primary-fixed": "#ffdad2",
+            "outline": "#8a726c",
+            "on-background": "#1c1c19",
+            "tertiary-container": "#008485",
+            "surface-container": "#f0ede9",
+            "tertiary-fixed-dim": "#74d6d7",
+            "inverse-on-surface": "#f3f0eb",
+            "secondary": "#615e5a",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#e4dfd9",
+            "on-secondary-container": "#65625e",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#f6f3ee",
+            "on-tertiary-container": "#ffffff",
+            "secondary-fixed": "#e7e1dc",
+            "error": "#ba1a1a",
+            "surface-variant": "#e5e2dd",
+            "tertiary": "#00696a",
+            "on-secondary-fixed-variant": "#494643",
+            "surface-dim": "#dcdad5",
+            "on-primary": "#ffffff",
+            "outline-variant": "#ddc0b9",
+            "primary-fixed-dim": "#ffb4a2",
+            "on-secondary-fixed": "#1d1b18",
+            "inverse-surface": "#31302d",
+            "background": "#fcf9f4",
+            "on-primary-fixed": "#3c0700",
+            "on-primary-fixed-variant": "#812811",
+            "error-container": "#ffdad6",
+            "surface-tint": "#a13f26",
+            "tertiary-fixed": "#91f3f3",
+            "secondary-fixed-dim": "#cbc6c1",
+            "on-surface": "#1c1c19",
+            "on-tertiary-fixed-variant": "#004f50",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#fcf9f4",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "space-lg": "2rem",
+            "margin": "3rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-sm">
+<nav class="flex justify-between items-center w-full max-w-[1366px] mx-auto px-12 py-4">
+<a class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold" href="#">
+        Institut Seni dan Budaya Nusantara
+      </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Galeri Karya</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Pameran</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Berita</a>
+<a class="font-label-lg text-label-lg text-primary border-b-2 border-primary pb-1 font-semibold transition-colors duration-200" href="#profil">Profil</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#program-studi">Program Studi</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="font-label-lg text-label-lg px-5 py-2.5 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary transition-colors duration-200" href="#">
+          Login Admin
+        </a>
+</div>
+</nav>
+</header>
+<main class="w-full max-w-[1366px] mx-auto px-12">
+<!-- Editorial Hero & Profil Singkat -->
+<section class="pt-16 pb-16 border-b border-outline-variant" id="profil">
+<div class="grid grid-cols-12 gap-6 items-end mb-12">
+<div class="col-span-12 lg:col-span-8">
+<span class="inline-block font-label-sm text-label-sm uppercase text-primary mb-4 tracking-widest">
+            Profil Institusi • Sejak 1978
+          </span>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+            Merawat Tradisi, Merintis Ekspresi Kontemporer Nusantara.
+          </h1>
+</div>
+<div class="col-span-12 lg:col-span-4 lg:pb-2">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Lembaga pendidikan tinggi seni yang memadukan riset akademis, praktik studio mendalam, dan pelestarian warisan budaya kepulauan.
+          </p>
+</div>
+</div>
+<!-- Asymmetric Hero Visual + Sejarah Singkat -->
+<div class="grid grid-cols-12 gap-6 items-start">
+<div class="col-span-12 lg:col-span-7">
+<div class="overflow-hidden rounded-xl border border-outline-variant bg-surface-container-lowest">
+<img class="w-full h-[460px] object-cover" data-alt="Arsitektur kampus galeri seni modern di Indonesia yang memadukan beton ekspos, kayu jati hangat, dan halaman terbuka dengan pencahayaan alami pagi hari. Suasana tenang dan kontemplatif, palet warna krem hangat, terakota, dan cokelat kayu alami dalam estetika editorial minimalis." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeZIoIBlEhXohYWu7uxST7C0p8ZjtfJmp-xX_WuwBG0lC7CpTi6wiG4udWj3pHudjPcwQNoExUdlxttGDUGRZzYVQBMJvGqOj_HcSu4mkVILK_ejGmvtOIxRz6D108ebNe3nO9-evkS0yqrGx6ZXuS6yBqygYMpINiDFaYVhlxAj5NpgK-T9PNYbHEdQbi5lXRUOiLEstMyntJnBfFrEwA1jxpWitqh4RwdKSCJLI">
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 lg:pl-6 flex flex-col justify-between h-full">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-4">Sejarah Singkat</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+              Didirikan pada tahun 1978 oleh sekelompok perupa, budayawan, dan akademisi di Yogyakarta, Institut Seni dan Budaya Nusantara (ISBN) lahir dari kebutuhan akan ruang belajar yang menjembatani kearifan lokal dengan wacana seni rupa global.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+              Selama lebih dari empat dekade, ISBN telah melahirkan kurator, perupa kontemporer, desainer, koreografer, dan sineas yang karyanya dipamerkan di berbagai biennale internasional serta institusi budaya terkemuka.
+            </p>
+</div>
+<div class="grid grid-cols-3 gap-4 pt-6 border-t border-outline-variant">
+<div>
+<p class="font-headline-md text-headline-md text-primary">46+</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Tahun Berkarya</p>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-primary">5</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Program Unggulan</p>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-primary">12.400</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Arsip &amp; Koleksi</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visi & Misi -->
+<section class="py-16 border-b border-outline-variant">
+<div class="grid grid-cols-12 gap-6">
+<!-- Visi: Large Serif Quote -->
+<div class="col-span-12 lg:col-span-5 pr-0 lg:pr-8">
+<span class="inline-block font-label-sm text-label-sm uppercase text-primary mb-4">Visi Institusi</span>
+<blockquote class="font-headline-lg text-headline-lg text-on-surface italic leading-snug">
+            “Menjadi pusat unggulan pendidikan, penciptaan, dan pengkajian seni budaya Nusantara yang berdaya saing global serta berakar kuat pada nilai kemanusiaan.”
+          </blockquote>
+<div class="mt-6 flex items-center gap-3">
+<span class="w-8 h-[1px] bg-primary"></span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Senat Akademik ISBN</span>
+</div>
+</div>
+<!-- Misi: Clean Editorial List -->
+<div class="col-span-12 lg:col-span-7">
+<span class="inline-block font-label-sm text-label-sm uppercase text-primary mb-4">Misi Strategis</span>
+<div class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+<div class="py-5 flex gap-6 items-start">
+<span class="font-headline-sm text-headline-sm text-primary shrink-0">01</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Pendidikan Berbasis Studio &amp; Riset</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Menyelenggarakan pembelajaran seni yang menyeimbangkan penguasaan teknik kriya tradisional dengan eksplorasi media kontemporer dan kajian teoritis.
+                </p>
+</div>
+</div>
+<div class="py-5 flex gap-6 items-start">
+<span class="font-headline-sm text-headline-sm text-primary shrink-0">02</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Pelestarian &amp; Digitalisasi Arsip Budaya</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Mendokumentasikan, meneliti, dan mengarsipkan kekayaan seni rupa, tekstil, tari, dan musik Nusantara agar dapat diakses oleh peneliti lintas generasi.
+                </p>
+</div>
+</div>
+<div class="py-5 flex gap-6 items-start">
+<span class="font-headline-sm text-headline-sm text-primary shrink-0">03</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Ekosistem Pameran &amp; Kolaborasi Global</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Membangun jejaring kuratorial dengan museum, galeri, dan perguruan tinggi seni internasional untuk memperluas dialog budaya.
+                </p>
+</div>
+</div>
+<div class="py-5 flex gap-6 items-start">
+<span class="font-headline-sm text-headline-sm text-primary shrink-0">04</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Pengabdian Masyarakat Berkelanjutan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Memberdayakan komunitas perajin dan seniman daerah melalui program residensi, lokakarya desain, serta pendampingan ekonomi kreatif.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Program Studi -->
+<section class="py-16 border-b border-outline-variant" id="program-studi">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="inline-block font-label-sm text-label-sm uppercase text-primary mb-3">Akademik &amp; Kurikulum</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Program Studi Unggulan</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Lima program sarjana terakreditasi unggul yang dirancang untuk membentuk praktisi seni, pemikir budaya, dan inovator kreatif.
+        </p>
+</div>
+<!-- Editorial Bento Grid: 3 top + 2 wide bottom -->
+<div class="grid grid-cols-12 gap-6">
+<!-- 1. Seni Rupa Murni -->
+<article class="col-span-12 md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-200">
+<div>
+<img class="w-full h-52 object-cover" data-alt="Studio seni rupa murni yang luas dengan kanvas lukis besar, palet cat minyak, dan patung tanah liat di atas meja kerja kayu. Cahaya alami masuk dari jendela tinggi, nuansa krem hangat dan aksen terakota, gaya fotografi editorial museum." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_5p9PNRKxaFpnEslBjg335CHQlpXRuJDFbMMzl9G3P2wzrNFoBTPvnMcYM91WIQFUKpRswUd8IA8m3kDm7fJSkmxII6eeImvGyJrJkBC4YIZ8G6d4Roqac5cod8bH34JTzoKiRAx8BaRx0AqXShIUcgDdXQyG0wrBWBWR0ChS_2oAKMMhvq3SP5W0S-oxhBPaC75AuWE5YjnjBrtRe6xm8p4ehFVm54A8st4gVcM">
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant text-on-surface-variant">
+                  Sarjana (S.Sn.)
+                </span>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="palette">palette</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Seni Rupa Murni</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Eksplorasi mendalam dalam seni lukis, patung, seni grafis, dan instalasi kontemporer dengan pendekatan konseptual dan kuratorial.
+              </p>
+</div>
+</div>
+<div class="px-6 py-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Akreditasi Unggul</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline" href="#">Lihat Kurikulum →</a>
+</div>
+</article>
+<!-- 2. Kriya Seni & Tekstil -->
+<article class="col-span-12 md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-200">
+<div>
+<img class="w-full h-52 object-cover" data-alt="Karya tekstil tenun ikat tradisional dan batik kontemporer dengan pewarna alam terakota dan indigo yang tergantung rapi di studio kriya. Pencahayaan lembut museum, latar belakang dinding krem bersih, estetika editorial minimalis." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7efAkjIo6Zeyw-GVoFcpCCaOcwOJdp0_uo4nV0PJTLTMOBwpAZ8ugqACZ95DT0Pog-IYX9rbnmBgd9248EioQo-OMjGip1vCIh4iUO__AiUaZx2Rd_l6ITJ9I_bhqjKHj6K-ifOXdWEu9KmXImKvTvuu_H2nG56FWMPBSh_atLFuj8wQG4Gg5S15fHfO-JtVp9RRMfH7xf5ESS8fNpojkmkPXMSJfEYwaz_hs5Gs">
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant text-on-surface-variant">
+                  Sarjana (S.Sn.)
+                </span>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="texture">texture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Kriya Seni &amp; Tekstil</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Pengembangan teknik batik, tenun, keramik, dan kriya kayu yang memadukan presisi tradisi dengan inovasi material berkelanjutan.
+              </p>
+</div>
+</div>
+<div class="px-6 py-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Akreditasi Unggul</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline" href="#">Lihat Kurikulum →</a>
+</div>
+</article>
+<!-- 3. Desain Komunikasi Visual -->
+<article class="col-span-12 md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-200">
+<div>
+<img class="w-full h-52 object-cover" data-alt="Meja kerja studio desain komunikasi visual dengan buku tipografi, sketsa layout editorial, dan sampel kertas cetak berkualitas tinggi. Pencahayaan studio bersih dan hangat, palet warna krem, arang, dan terakota." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_hH-bjVe-SaMCffOqMgJpR-W-hjrncI1VETkxHQPdvydT0F1Hdw2Lu2fPg8wJww4vcf0Eb2DJdoPeu6OOIMoJc8XPGolRm9Q8uxezkrEbp72EFqQ7Xgz7zux74jHD3OAIMBxzPWmU_UhkaJoFf5yAxIef5Ng-2g04LHPptONUCU9GIKUfXyKpuNp7e9R3nawe6qqfJTJLCm3pRWU-l9fgQlsQhb0yEb7HD2-8xhg">
+<div class="p-6">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant text-on-surface-variant">
+                  Sarjana (S.Ds.)
+                </span>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="design_services">design_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Desain Komunikasi Visual</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Perancangan identitas visual, tipografi, ilustrasi, dan media interaktif yang berorientasi pada narasi budaya serta komunikasi strategis.
+              </p>
+</div>
+</div>
+<div class="px-6 py-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Akreditasi Unggul</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline" href="#">Lihat Kurikulum →</a>
+</div>
+</article>
+<!-- 4. Seni Tari & Karawitan -->
+<article class="col-span-12 md:col-span-6 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-200">
+<div class="grid grid-cols-1 sm:grid-cols-12 h-full">
+<div class="sm:col-span-5">
+<img class="w-full h-full min-h-[240px] object-cover" data-alt="Penari kontemporer Nusantara berlatih di pendopo lantai kayu dengan iringan instrumen gamelan perunggu di latar belakang. Pencahayaan dramatis namun hangat, nuansa krem dan emas tembaga, gaya fotografi dokumenter seni." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCohDe4dvK2T41rffc8wZ-vNWcXyKVFCx5opeX_J9DgB13L99FPQOIC_nq1_QgW089ybqG7o0Focf4SXp5Dn8R-ZY_f_D4gG8PEupQoVTp1n5fYfntJ9qSan4igYfTkQt2Hhj5v3UoAp6Q1gaqltSaJRQVpKreGOauoBTc7AlU3lMc94gXlXVn_P8KLDvmbQA3lZaJ73gXNxqZUi-E5cuElPelefKAKIcXTdQKJp1g">
+</div>
+<div class="sm:col-span-7 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant text-on-surface-variant">
+                    Sarjana (S.Sn.)
+                  </span>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="music_note">music_note</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Seni Tari &amp; Karawitan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Kajian koreografi, pertunjukan tari klasik maupun kontemporer, serta komposisi musik gamelan Nusantara dalam perspektif lintas budaya.
+                </p>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Akreditasi Unggul</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline" href="#">Lihat Kurikulum →</a>
+</div>
+</div>
+</div>
+</article>
+<!-- 5. Film & Media Baru -->
+<article class="col-span-12 md:col-span-6 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-200">
+<div class="grid grid-cols-1 sm:grid-cols-12 h-full">
+<div class="sm:col-span-5">
+<img class="w-full h-full min-h-[240px] object-cover" data-alt="Instalasi seni media baru dan proyeksi film dokumenter di ruang galeri minimalis dengan tata cahaya lembut. Pengunjung mengamati layar proyeksi artistik, palet warna hangat dan kontras tinggi yang elegan." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjCWB3IvV8ZbZzLRGcwdfpTKm5J4RqwmMQItW09kYC5QuOG-cLyOXeCaIuU4nvnmbzxTMUae8huW6-_v-1WIiB8WGpcbB_5W2PO8K4GNNmBYqGrhW38K5jAWRols1yjGX4AI5EtgIMExCycerpx1fIw4e5kRmAUAk3oM2PpnGZmE35YC6dtnTOqm0JtGzzZ0Yrd1Y6V3HbrPQmaeMyfkdEVl_KjMJhYDaTEC507c8">
+</div>
+<div class="sm:col-span-7 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-1 rounded bg-surface-container-low border border-outline-variant text-on-surface-variant">
+                    Sarjana (S.Sn.)
+                  </span>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="movie">movie</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Film &amp; Media Baru</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Produksi film dokumenter, sinematografi eksperimental, animasi, dan seni instalasi digital berbasis riset sosial-budaya.
+                </p>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Akreditasi Baik Sekali</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline" href="#">Lihat Kurikulum →</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Fasilitas Kampus -->
+<section class="py-16" id="fasilitas">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="inline-block font-label-sm text-label-sm uppercase text-primary mb-3">Infrastruktur &amp; Ruang Berkarya</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Fasilitas Kampus</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Ruang-ruang studio berstandar museum dan bengkel kerja yang dirancang untuk mendukung proses penciptaan, riset, dan pameran publik.
+        </p>
+</div>
+<!-- Editorial Gallery Grid -->
+<div class="grid grid-cols-12 gap-6">
+<!-- 1. Galeri Utama (Large Featured) -->
+<figure class="col-span-12 lg:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<img class="w-full h-[380px] object-cover" data-alt="Interior Galeri Utama museum seni kontemporer dengan langit-langit tinggi, lantai teraso krem hangat, pencahayaan spotlight presisi pada lukisan abstrak besar dan patung di pedestal putih. Suasana tenang dan prestisius." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm_Thzb2DPv3Hd8mXtocQ75qgYOZ0gba3gB523OJf28HvmCaeMaibzZTEYxzyuUkKZSEeRtkyH6wfD_WsbDpEovc2jKfJD83sHpIHAULschEL2UaXVQwji2PDoQdHJnoB8iXvsxg2VHdy13BV64Fo3n6hTkDO90ib6k8UYRkczNkk7NGLqPBZ0xL6XnvOb1TUvzk36dRs6GrAJV2Xy1jRT8R5dWdavaWdynkFm-2M">
+<figcaption class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-outline-variant">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Galeri Utama Nusantara</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Ruang pamer seluas 1.200 m² dengan sistem kontrol iklim dan tata cahaya museum untuk pameran tetap maupun biennale.
+              </p>
+</div>
+<span class="font-label-sm text-label-sm uppercase px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant text-on-surface-variant shrink-0">
+              Gedung A • Lantai 1
+            </span>
+</figcaption>
+</figure>
+<!-- 2. Studio Patung -->
+<figure class="col-span-12 lg:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<img class="w-full h-[260px] lg:h-[300px] object-cover" data-alt="Studio patung yang lapang dengan patung batu andesit setengah jadi, pahat logam, dan meja putar kayu di bawah cahaya alami jendela besar. Suasana kerja artistik, palet warna batu abu-abu hangat dan krem." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcqbGhTgTGh5TbzcH22Ib8sA_Zz05L01sZ1j_6KvNjKdZcFO_rfjbAH_ImclmYp3gRGVOxn2NeyiOf3nEUBP6FIRu8EohUziCD8k9VJDCG4ciQQEN6-51piMDs6SV1YVPiFG0KUFM_83oWlZAbKF9SObCEbubSfN7k2eXoeI0C9l2XxVnUQk00RrKqOVtfthdXLKja9xIiBJETB3bJKPCvD-QA53w_Qv4rxxrC4No">
+<figcaption class="p-6 border-t border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Studio Patung &amp; Keramik</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Dilengkapi tungku pembakaran suhu tinggi, area pahat batu, serta bengkel pengecoran logam.
+            </p>
+</figcaption>
+</figure>
+<!-- 3. Studio Tekstil -->
+<figure class="col-span-12 md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<img class="w-full h-56 object-cover" data-alt="Studio tekstil dengan alat tenun bukan mesin (ATBM) dari kayu jati, gulungan benang katun warna terakota dan krem alami, serta meja canting batik. Pencahayaan hangat dan rapi." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJVyrk9k_25i21l-5l8C7CXKyo3mJg6YhHdjzc5sQh3Tk_n4asE8-3Pq8EmaIwrpmqNRwgzMCZ3q3yH8pdvy24wFE5kJFN1d_KjoaQxG3XZC6iaS1xHoNQyIOz8H3764IYS5G56ZIAzeMOCRF_XxLaUEEX_wPTvk8WNuDKW9P52UjRd_IKIJN8CTDF5c1daNwl3zAfk5I-pwhhgGFwN2-Muk6ShVLF1hbdasm1f1E">
+<figcaption class="p-6 border-t border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Studio Tekstil &amp; Pewarnaan Alam</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Laboratorium tenun ATBM, canting batik tulis, serta kebun riset tanaman pewarna alami Nusantara.
+            </p>
+</figcaption>
+</figure>
+<!-- 4. Perpustakaan Seni -->
+<figure class="col-span-12 md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<img class="w-full h-56 object-cover" data-alt="Perpustakaan seni dan arsip budaya dengan rak buku kayu tinggi berisi monograf seni, katalog pameran langka, dan meja baca panjang dengan lampu meja kuningan. Suasana hening, hangat, dan akademis." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDENpLPvrppytpuqSIz3rCh6U5t9JWPdEbAwrRN5DT8q5OuJGpGP2h_IWhTi0fT5vz4DyppQbGYV29EzT2pQdsmRYJBBxsvdIhB9EOH3MjZI60Bk7nXEE75c5wBM4Hn224b0knv8DDKondzN7JmboCtJrErqWZ2UUTiMckLztzYKHya8AMaIO9KZaOGABlmyrcfu1VSf4dW-uCjiHMeVlVydTXb12UZtqBfh_8iuDk">
+<figcaption class="p-6 border-t border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Perpustakaan &amp; Pusat Arsip Seni</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Menyimpan lebih dari 28.000 katalog pameran, manuskrip budaya, dan koleksi jurnal seni internasional.
+            </p>
+</figcaption>
+</figure>
+<!-- 5. Auditorium Pertunjukan -->
+<figure class="col-span-12 md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<img class="w-full h-56 object-cover" data-alt="Auditorium pertunjukan seni modern dengan akustik panel kayu jati, panggung luas, dan kursi penonton berjenjang yang rapi. Pencahayaan panggung hangat dan elegan, estetika arsitektur kontemporer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpLFsnW6Q1K1Dczxzi_E3k8grhjwJkAb9KYydyvOuMC8LSjq0zwiI2fZIyMNH9q3mq0oe5nGwWne4HsEtN6rqlQ1nJKluXXnFjP1U1dVRIkNhwpWGCby1a9tXAJeUbA47PoiQZsQhHBUcBV4gXijX7CSryf8uUQJh0Fby_bpoAf5wI06YSaS_shktCv3tv74hOKlVun8DliVIJJyR-dq1RvN575kGxXzytAhCXjks">
+<figcaption class="p-6 border-t border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Auditorium Pertunjukan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Gedung teater berkapasitas 450 kursi dengan tata akustik presisi untuk pementasan tari, karawitan, dan pemutaran film.
+            </p>
+</figcaption>
+</figure>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant mt-8">
+<div class="w-full max-w-[1366px] mx-auto px-12 py-16">
+<div class="grid grid-cols-12 gap-8 pb-12 border-b border-outline-variant">
+<div class="col-span-12 lg:col-span-5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-3">
+            Institut Seni dan Budaya Nusantara
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+            Jl. Taman Budaya No. 18, Yogyakarta 55131, Indonesia. Pusat pendidikan tinggi seni, riset kuratorial, dan pelestarian budaya.
+          </p>
+</div>
+<div class="col-span-12 lg:col-span-7 flex flex-wrap lg:justify-end gap-x-8 gap-y-3 items-start">
+<a class="font-label-lg text-label-lg text-primary font-semibold hover:text-primary transition-colors duration-200" href="#profil">Profil</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#program-studi">Program Studi</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#fasilitas">Fasilitas</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Galeri Karya</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Pameran</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Berita &amp; Pengumuman</a>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2026 Institut Seni dan Budaya Nusantara. Seluruh hak cipta dilindungi.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">
+          Terakreditasi Unggul • BAN-PT
+        </p>
+</div>
+</div>
+</footer>
+
+
+</body></html>

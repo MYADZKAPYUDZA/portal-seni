@@ -1,0 +1,406 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Berita &amp; Pengumuman — Institut Seni dan Budaya Nusantara</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#ebe8e3",
+            "primary-container": "#c0563b",
+            "surface": "#fcf9f4",
+            "inverse-primary": "#ffb4a2",
+            "on-surface-variant": "#56423d",
+            "on-primary-container": "#ffffff",
+            "primary": "#a03e25",
+            "on-tertiary-fixed": "#002020",
+            "surface-container-highest": "#e5e2dd",
+            "on-secondary": "#ffffff",
+            "primary-fixed": "#ffdad2",
+            "outline": "#8a726c",
+            "on-background": "#1c1c19",
+            "tertiary-container": "#008485",
+            "surface-container": "#f0ede9",
+            "tertiary-fixed-dim": "#74d6d7",
+            "inverse-on-surface": "#f3f0eb",
+            "secondary": "#615e5a",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#e4dfd9",
+            "on-secondary-container": "#65625e",
+            "on-error-container": "#93000a",
+            "surface-container-low": "#f6f3ee",
+            "on-tertiary-container": "#ffffff",
+            "secondary-fixed": "#e7e1dc",
+            "error": "#ba1a1a",
+            "surface-variant": "#e5e2dd",
+            "tertiary": "#00696a",
+            "on-secondary-fixed-variant": "#494643",
+            "surface-dim": "#dcdad5",
+            "on-primary": "#ffffff",
+            "outline-variant": "#ddc0b9",
+            "primary-fixed-dim": "#ffb4a2",
+            "on-secondary-fixed": "#1d1b18",
+            "inverse-surface": "#31302d",
+            "background": "#fcf9f4",
+            "on-primary-fixed": "#3c0700",
+            "on-primary-fixed-variant": "#812811",
+            "error-container": "#ffdad6",
+            "surface-tint": "#a13f26",
+            "tertiary-fixed": "#91f3f3",
+            "secondary-fixed-dim": "#cbc6c1",
+            "on-surface": "#1c1c19",
+            "on-tertiary-fixed-variant": "#004f50",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#fcf9f4",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "space-lg": "2rem",
+            "margin": "3rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- 1. TopNavBar -->
+<header class="sticky top-0 z-40 bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<nav aria-label="Navigasi Utama" class="flex justify-between items-center w-full max-w-[1366px] mx-auto px-12 py-4">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface tracking-tight" href="#">
+        Institut Seni dan Budaya Nusantara
+      </a>
+<ul class="hidden md:flex items-center gap-8">
+<li>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+</li>
+<li>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Galeri Karya</a>
+</li>
+<li>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pameran</a>
+</li>
+<li>
+<a aria-current="page" class="font-label-lg text-label-lg text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 font-semibold transition-colors duration-200" href="#">Berita</a>
+</li>
+<li>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+</li>
+<li>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Program Studi</a>
+</li>
+</ul>
+<div class="flex items-center gap-4">
+<a class="font-label-lg text-label-lg px-5 py-2.5 rounded-lg border border-on-surface text-on-surface hover:bg-surface-container transition-colors duration-200" href="#">
+          Login Admin
+        </a>
+</div>
+</nav>
+</header>
+<main class="w-full max-w-[1366px] mx-auto px-12 pt-16 pb-24">
+<!-- 2. Header Halaman Editorial -->
+<section class="pb-12 border-b border-outline-variant">
+<div class="grid grid-cols-12 gap-6 items-end">
+<div class="col-span-12 lg:col-span-8">
+<p class="font-label-sm text-label-sm uppercase text-primary mb-3">Arsip Warta &amp; Jurnalistik</p>
+<h1 class="font-display-lg text-display-lg text-on-surface">Berita &amp; Pengumuman</h1>
+</div>
+<div class="col-span-12 lg:col-span-4">
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Kabar terbaru seputar kegiatan kuratorial, simposium seni rupa, pencapaian akademik, serta pengumuman resmi Institut Seni dan Budaya Nusantara.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. Berita Utama (Featured) / Pratinjau Detail Berita -->
+<section aria-labelledby="featured-news-title" class="py-16 border-b border-outline-variant">
+<div class="grid grid-cols-12 gap-12 items-start">
+<!-- Foto Besar -->
+<div class="col-span-12 lg:col-span-7">
+<figure class="overflow-hidden rounded-xl border border-outline-variant bg-surface-container-lowest">
+<img class="w-full h-[460px] object-cover" data-alt="An expansive, sunlit contemporary art gallery interior in Nusantara featuring large-scale abstract terracotta and charcoal textile installations suspended from high ceilings. Warm natural light filters through tall architectural windows onto polished travertine floors, illuminating a quiet, contemplative exhibition space. Editorial museum photography with warm cream and earthy terracotta tones, crisp architectural lines, and understated luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZn1CB1ZRZKGHBGtOg2gbJiffiJNZCohpmn0T81oDi0v8MwGap8KwCJCQzTbY3_VlAOKNaVBf5R07jKG-qztYAfJSq8OvKGI5DYUJWTVrb6UIkLwDITB-GleAISGCpMsn1F1FDCkgZOmUW26Hh8Vbkz1_2uutvOcxFmkpsZfcRR_2nQT-CUHE_qzvC-ALBq8cGhopJr-vSFTVRZgMV3kQ_6gW8JjDaTSq-KxV-_dQ">
+<figcaption class="px-5 py-3 border-t border-outline-variant bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">Dokumentasi Pembukaan Pameran Retrospektif Tenun &amp; Ruang di Galeri Utama ISBN, 2026.</figcaption>
+</figure>
+</div>
+<!-- Detail Artikel Editorial -->
+<div class="col-span-12 lg:col-span-5 flex flex-col justify-between h-full">
+<div>
+<div class="flex items-center gap-3 mb-5">
+<span class="px-3 py-1 rounded-lg bg-surface-container-low border border-outline-variant font-label-sm text-label-sm uppercase text-primary">
+                Seni Rupa
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14 Mei 2026</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6" id="featured-news-title">
+              Simposium Internasional Seni Tekstil Nusantara: Merajut Tradisi dalam Wacana Kontemporer
+            </h2>
+<div class="space-y-4 font-body-lg text-body-lg text-on-surface-variant">
+<p>
+                Institut Seni dan Budaya Nusantara resmi membuka rangkaian simposium tahunan yang mempertemukan perupa, kurator, dan peneliti tekstil dari dua belas negara di Asia Tenggara dan Eropa.
+              </p>
+<p class="font-body-md text-body-md">
+                Mengusung tema pelestarian teknik tenun ikat dan eksplorasi material organik, forum ini menghadirkan pameran arsip langka abad ke-19 sekaligus diskusi panel mengenai keberlanjutan ekosistem kriya di era digital.
+              </p>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="edit_note">edit_note</span>
+<span class="font-label-lg text-label-lg text-on-surface">14 Mei 2026</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Baca Artikel Lengkap</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Daftar Berita Terbaru (Grid 3 Kolom) -->
+<section aria-labelledby="latest-news-heading" class="py-16 border-b border-outline-variant">
+<div class="flex items-end justify-between mb-10">
+<div>
+<p class="font-label-sm text-label-sm uppercase text-primary mb-2">Warta Terkini</p>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="latest-news-heading">Daftar Berita Terbaru</h2>
+</div>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200 inline-flex items-center gap-1" href="#">
+<span>Lihat Semua Arsip</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Kartu Berita 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<div>
+<img class="w-full h-56 object-cover" data-alt="A close-up editorial photograph of a ceramicist's hands shaping raw terracotta clay on a minimalist pottery wheel inside a bright, quiet academic art studio. Soft natural daylight illuminates the warm earthy textures of the clay against a warm cream plaster wall, evoking a serene, museum-grade craftsmanship aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv-rbPMqnPt2ilsRg86bHo4euoEkFNFYP1kZLogzwxGqwJtJHYrmnEC0_5i2fdUijVocSOyBRIc61mG8TWQUrfm30su-5krcqXLHIVvrp5j4QqQPsCn9Ll5HTAUzJSqGrNyfCG67ELtM6S7jz3_uUy7_pCzdh_HdptkRg-cztVLfsp8-8MNxnUsc7KqVqG8jTU7Ty-8uySYhgmEva4A-074jBRqBvsetZkUN5Ice0">
+<div class="p-6">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-sm text-label-sm uppercase text-primary">Kriya &amp; Keramik</span>
+<time class="font-label-sm text-label-sm text-on-surface-variant">08 Mei 2026</time>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">
+                Residensi Seniman Keramik Jepang-Indonesia Hasilkan 24 Karya Eksperimental
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Kolaborasi lintas budaya selama enam minggu di Studio Kriya ISBN mengeksplorasi teknik pembakaran tradisional dengan tanah liat lokal.
+              </p>
+</div>
+</div>
+<div class="px-6 pb-6 pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Kartu Berita 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<div>
+<img class="w-full h-56 object-cover" data-alt="An atmospheric wide shot of a contemporary Indonesian dance rehearsal inside a minimalist architectural pavilion with warm timber floors and cream stone walls. Two dancers in understated earth-toned attire perform an expressive, sculptural movement bathed in soft afternoon sunlight, capturing editorial poise and cultural depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNK0mmmn_m3zFx6yRq8RH-qwO1C8mxcZ-827Faf8AtoctSOUWqUa6X6Dtz2q0JwUs7y2hxsoS8HHUTRY3l-I76jUd8LYaFAtwz9ptj66op8my3PWwE35Q3mltrec-wlL4wU0qebwcjEHYV2e-wQDl7ogl_jCvxCgKfxfuNN7dgVtEveDUtBtUdmPWKwq0PPa5aHlPojMVHfbo58jEwG5mzLVjMCa-frXxK1VDdjhc">
+<div class="p-6">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-sm text-label-sm uppercase text-primary">Seni Pertunjukan</span>
+<time class="font-label-sm text-label-sm text-on-surface-variant">02 Mei 2026</time>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">
+                Program Studi Tari Kontemporer Raih Penghargaan di Festival Seni Asia
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Karya koreografi bertajuk "Jejak Sunyi" memukau dewan juri internasional melalui perpaduan gerak klasik dan tata ruang minimalis.
+              </p>
+</div>
+</div>
+<div class="px-6 pb-6 pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Kartu Berita 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+<div>
+<img class="w-full h-56 object-cover" data-alt="An editorial overhead view of rare archival art books, handwritten curatorial manuscripts, and vintage monochrome exhibition plates arranged neatly on a warm oak library table. Soft, diffused natural lighting highlights the textured cream paper and muted terracotta bookbindings, evoking academic rigor and museum heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9pgMhPbB1Tbs3IRMPzkyAcJL9rAFcxYkVUnTTF8eQAPgmcjxOiMOKyx_EXuHRNgTNH8cJiE0ahOxPn_8TSn9387d1wHO6_cOuqqhJ6Prz3Bfa4A4Cf8snQ--yWVMe8MummVfN8nCqyMhYuyuaKxmQwD0T8cbwIiMJJULPuGdJr4Ps9z4hFTW3CnX8PrxYSQ_0zdpDdQ3tuDwMQ9aWoOWv6zgxzpAgatEROt6KJ7Q">
+<div class="p-6">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-sm text-label-sm uppercase text-primary">Arsip &amp; Pustaka</span>
+<time class="font-label-sm text-label-sm text-on-surface-variant">24 April 2026</time>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">
+                Digitalisasi 1.500 Manuskrip Seni Rupa Klasik Kini Dapat Diakses Publik
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Perpustakaan Pusat ISBN meluncurkan portal repositori terbuka untuk mendukung riset sejarah seni bagi akademisi dan mahasiswa.
+              </p>
+</div>
+</div>
+<div class="px-6 pb-6 pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- 5. Daftar Pengumuman Resmi -->
+<section aria-labelledby="announcements-heading" class="pt-16">
+<div class="grid grid-cols-12 gap-12">
+<div class="col-span-12 lg:col-span-4">
+<p class="font-label-sm text-label-sm uppercase text-primary mb-2">Informasi Akademik</p>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4" id="announcements-heading">
+            Daftar Pengumuman Resmi
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Pemberitahuan resmi dari Biro Akademik dan Kuratorial mengenai pendaftaran mahasiswa baru, program beasiswa, serta panggilan terbuka pameran.
+          </p>
+</div>
+<div class="col-span-12 lg:col-span-8">
+<div class="border-t border-outline-variant divide-y divide-outline-variant">
+<!-- Pengumuman 1 -->
+<article class="py-6 flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+<div class="sm:w-40 shrink-0">
+<time class="block font-label-sm text-label-sm text-on-surface-variant mb-2">15 Mei 2026</time>
+<span class="inline-block px-2.5 py-1 rounded-lg bg-surface-container-low border border-outline-variant font-label-sm text-label-sm uppercase text-primary">
+                  Pengumuman
+                </span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Jadwal Pendaftaran Mahasiswa Baru Tahun Akademik 2026/2027</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pendaftaran jalur portofolio dan ujian keterampilan seni dibuka mulai 1 Juni hingga 15 Juli 2026 untuk seluruh program sarjana dan pascasarjana.</p>
+</div>
+<div class="shrink-0 sm:pt-1">
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Unduh Edaran</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+</a>
+</div>
+</article>
+<!-- Pengumuman 2 -->
+<article class="py-6 flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+<div class="sm:w-40 shrink-0">
+<time class="block font-label-sm text-label-sm text-on-surface-variant mb-2">10 Mei 2026</time>
+<span class="inline-block px-2.5 py-1 rounded-lg bg-surface-container-low border border-outline-variant font-label-sm text-label-sm uppercase text-primary">
+                  Pengumuman
+                </span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">
+                  Beasiswa Karya Seni &amp; Riset Budaya Nusantara Semester Ganjil
+                </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Kesempatan pendanaan penuh bagi mahasiswa aktif yang mengajukan proposal penciptaan karya inovatif atau penelitian pelestarian budaya daerah.
+                </p>
+</div>
+<div class="shrink-0 sm:pt-1">
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Detail Syarat</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Pengumuman 3 -->
+<article class="py-6 flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+<div class="sm:w-40 shrink-0">
+<time class="block font-label-sm text-label-sm text-on-surface-variant mb-2">01 Mei 2026</time>
+<span class="inline-block px-2.5 py-1 rounded-lg bg-surface-container-low border border-outline-variant font-label-sm text-label-sm uppercase text-primary">
+                  Pengumuman
+                </span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">
+                  Open Call Pameran Tahunan Galeri ISBN: "Ekologi &amp; Materialitas"
+                </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Kurator Galeri Utama mengundang perupa muda, alumni, dan dosen untuk mengirimkan proposal karya instalasi, lukis, maupun media baru sebelum 30 Juni 2026.</p>
+</div>
+<div class="shrink-0 sm:pt-1">
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:text-on-primary-fixed-variant transition-colors duration-200" href="#">
+<span>Kirim Proposal</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 6. Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="w-full max-w-[1366px] mx-auto px-12 py-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-outline-variant">
+<div class="md:col-span-5">
+<p class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-3">
+            Institut Seni dan Budaya Nusantara
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+            Pusat pendidikan tinggi seni, penelitian budaya, dan ruang kuratorial kontemporer yang berakar pada kekayaan tradisi Nusantara.
+          </p>
+</div>
+<div class="md:col-span-7 flex flex-wrap md:justify-end gap-x-8 gap-y-4 items-start">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Program Studi</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fasilitas</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Galeri Karya</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pameran</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-inverse-primary font-semibold transition-colors duration-200" href="#">Berita &amp; Pengumuman</a>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2026 Institut Seni dan Budaya Nusantara. Seluruh hak cipta dilindungi.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+          Jl. Kebudayaan No. 18, Yogyakarta 55152
+        </p>
+</div>
+</div>
+</footer>
+
+
+</body></html>
